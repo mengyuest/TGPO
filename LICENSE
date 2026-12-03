@@ -19,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-Third-party files
-
-The following files come from other projects and remain under their own
-licenses:
-
-- tgpo/custom_envs/xmls/ant.xml, tgpo/custom_envs/xmls/ant_stl.xml
-  Adapted from Brax (https://github.com/google/brax), Apache License 2.0.
-- tgpo/custom_envs/urdf/cf2p.urdf, tgpo/custom_envs/urdf/cf2.dae
-  From gym-pybullet-drones (https://github.com/utiasDSL/gym-pybullet-drones),
-  MIT License.

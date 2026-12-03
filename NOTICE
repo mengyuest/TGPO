@@ -1,0 +1,14 @@
+TGPO
+Copyright (c) 2026 Yue Meng, Fei Chen, Chuchu Fan
+Licensed under the MIT License (see LICENSE).
+
+Third-party files
+
+The following files come from other projects and remain under their own
+licenses:
+
+- tgpo/custom_envs/xmls/ant.xml, tgpo/custom_envs/xmls/ant_stl.xml
+  Adapted from Brax (https://github.com/google/brax), Apache License 2.0.
+- tgpo/custom_envs/urdf/cf2p.urdf, tgpo/custom_envs/urdf/cf2.dae
+  From gym-pybullet-drones (https://github.com/utiasDSL/gym-pybullet-drones),
+  MIT License.
